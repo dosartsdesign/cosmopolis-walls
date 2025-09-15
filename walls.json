@@ -1,0 +1,302 @@
+[
+	{
+		"name": "Amsterdan",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/amsterdan.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/amsterdan.png"
+	},	
+	{
+		"name": "Astana",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/astana.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/astana.png"
+	},
+	{
+		"name": "Athens",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/athens.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/athens.png"
+	},
+	{
+		"name": "Auckland",
+		"category": "Oceania",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/auckland.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/auckland.png"
+	},
+	{
+		"name": "Beijing",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/bejing.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/bejing.png"
+	},
+	{
+		"name": "Belfast",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/belfast.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/belfast.png"
+	},
+	{
+		"name": "Berlin",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/berlin.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/berlin.png"
+	},
+	{
+		"name": "Bogota",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/bogota.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/bogota.png"
+	},
+	{
+		"name": "Brazzaville",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/brazzaville.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/brazzaville.png"
+	},
+	{
+		"name": "Brisbane",
+		"category": "Oceania",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/brisbane.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/brisbane.png"
+	},
+	{
+		"name": "Brussels",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/brussels.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/brussels.png"
+	},
+	{
+		"name": "Buenos Aires",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/buenos_aires.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/buenos_aires.png"
+	},
+	{
+		"name": "Cairo",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/cairo.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/cairo.png"
+	},
+	{
+		"name": "Cape Town",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/cape_town.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/cape_town.png"
+	},
+	{
+		"name": "Chicago",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/chicago.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/chicago.png"
+	},
+	{
+		"name": "Dar Es Salaam",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/dar_es_salaam.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/dar_es_salaam.png"
+	},	
+	{
+		"name": "Delhi",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/delhi.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/delhi.png"
+	},
+	{
+		"name": "Dubai",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/dubai.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/dubai.png"
+	},
+	{
+		"name": "Dublin",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/dublin.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/dublin.png"
+	},
+	{
+		"name": "Edimburgh",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/edimburgh.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/edimburgh.png"
+	},
+	{
+		"name": "Hong Kong",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/hong_kong.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/hong_kong.png"
+	},
+	{
+		"name": "Istambul",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/istambul.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/istambul.png"
+	},
+	{
+		"name": "Jacarta",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/jacarta.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/jacarta.png"
+	},
+	{
+		"name": "Johannesburg",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/johannesburg.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/johannesburg.png"
+	},
+	{
+		"name": "Kinshasa",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/kinshasa.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/kinshasa.png"
+	},	
+	{
+		"name": "Kuala Lumpur",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/kuala_lumpur.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/kuala_lumpur.png"
+	},
+	{
+		"name": "Lima",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/lima.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/lima.png"
+	},
+	{
+		"name": "London",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/london.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/london.png"
+	},
+	{
+		"name": "Madrid",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/madrid.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/madrid.png"
+	},
+	{
+		"name": "Manila",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/manila.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/manila.png"
+	},
+	{
+		"name": "Marrakech",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/marrakech.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/marrakech.png"
+	},
+	{
+		"name": "Melbourne",
+		"category": "Oceania",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/melbourne.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/melbourne.png"
+	},
+	{
+		"name": "Moscow",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/moscow.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/moscow.png"
+	},
+	{
+		"name": "Mumbai",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/mumbai.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/mumbai.png"
+	},
+	{
+		"name": "New York",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/new_york.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/new_york.png"
+	},
+	{
+		"name": "Paris",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/paris.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/paris.png"
+	},
+	{
+		"name": "Perth",
+		"category": "Oceania",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/perth.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/perth.png"
+	},
+	{
+		"name": "Rio de Janeiro",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/rio_de_janeiro.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/rio_de_janeiro.png"
+	},
+	{
+		"name": "Rome",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/rome.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/rome.png"
+	},
+	{
+		"name": "Santiago",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/santiago.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/santiago.png"
+	},
+	{
+		"name": "Seoul",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/seoul.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/seoul.png"
+	},
+	{
+		"name": "Shangai",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/shangai.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/shangai.png"
+	},
+	{
+		"name": "Singapore",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/singapore.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/singapore.png"
+	},
+	{
+		"name": "Stockholm",
+		"category": "Europe",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/stockholm.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/stockholm.png"
+	},
+	{
+		"name": "Sydney",
+		"category": "Oceania",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/sydney.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/sydney.png"
+	},
+	{
+		"name": "Tel Aviv",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/tel_aviv.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/tel_aviv.png"
+	},
+	{
+		"name": "Tokyo",
+		"category": "Asia",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/tokyo.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/tokyo.png"
+	},
+	{
+		"name": "Toronto",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/toronto.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/toronto.png"
+	},
+	{
+		"name": "Tripoli",
+		"category": "Africa",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/tripoli.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/tripoli.png"
+	},	
+	{
+		"name": "Vancouver",
+		"category": "Americas",
+		"url": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/walls/vancouver.png",
+		"thumbnail": "https://gitlab.com/dougschuindt/cosmopolis-walls/-/raw/main/thumbs/vancouver.png"
+	}	
+]
