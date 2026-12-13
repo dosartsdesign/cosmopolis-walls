@@ -298,5 +298,35 @@
 		"category": "Americas",
 		"url": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/walls/vancouver.png",
 		"thumbnail": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/thumbs/vancouver.png"
+	},
+	{
+		"name": "Accra",
+		"category": "Africa",
+		"url": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/walls/accra.png",
+		"thumbnail": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/thumbs/accra.png"
+	},
+	{
+		"name": "Panama City",
+		"category": "Americas",
+		"url": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/walls/panama.png",
+		"thumbnail": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/thumbs/panama.png"
+	},
+	{
+		"name": "Riyadh",
+		"category": "Asia",
+		"url": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/walls/riyadh.png",
+		"thumbnail": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/thumbs/riyadh.png"
+	},
+	{
+		"name": "Warsaw",
+		"category": "Europe",
+		"url": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/walls/warsaw.png",
+		"thumbnail": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/thumbs/warsaw.png"
+	},
+	{
+		"name": "Wellington",
+		"category": "Oceania",
+		"url": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/walls/wellington.png",
+		"thumbnail": "https://cdn.jsdelivr.net/gh/dosartsdesign/cosmopolis-walls@main/thumbs/wellington.png"
 	}	
 ]
